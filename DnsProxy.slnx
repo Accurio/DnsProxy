@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="DnsProxy.csproj">
+    <BuildType Project="Release" />
+  </Project>
+</Solution>
